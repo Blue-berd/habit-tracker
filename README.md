@@ -6,7 +6,7 @@ Changes are stored in SQLite.
 
 ## Run locally
 
-Requires Node.js 18+.
+Requires Node.js 24.
 
 ```sh
 npm install
@@ -15,6 +15,13 @@ npm start
 
 Open `http://localhost:3000`. SQLite creates `data/habits.sqlite` automatically.
 Use `npm run dev` to restart on source changes.
+
+## Vercel preview
+
+The `development` branch is intended for Vercel Preview deployments. The hosted
+SQLite database is written under `/tmp`, which Vercel may clear between function
+instances or deployments. Use the preview to demonstrate the interface; do not
+rely on it to preserve habit data.
 
 ## Project layout
 
