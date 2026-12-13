@@ -1,7 +1,9 @@
 const Database = require("better-sqlite3");
 const fs = require("node:fs");
 const path = require("node:path");
-const dataDir = path.join(__dirname, "../../data");
+const dataDir = process.env.VERCEL
+  ? path.join("/tmp", "habit-tracker")
+  : path.join(__dirname, "../../data");
 fs.mkdirSync(dataDir, { recursive: true });
 const db = new Database(path.join(dataDir, "habits.sqlite"));
 db.pragma("journal_mode = WAL");
