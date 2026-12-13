@@ -1,6 +1,8 @@
 # Ritual — Habit Tracker
 
-A full-stack habit tracker built with Express, EJS, and SQLite. Create habits and edit any day in a rolling seven-day view: done, not done, or no entry. Changes are stored in SQLite.
+A full-stack habit tracker built with Express, EJS, and SQLite. Create habits
+and edit any day in a rolling seven-day view: done, not done, or no entry.
+Changes are stored in SQLite.
 
 ## Run locally
 
@@ -11,7 +13,8 @@ npm install
 npm start
 ```
 
-Open `http://localhost:3000`. SQLite creates `data/habits.sqlite` automatically. Use `npm run dev` to restart on source changes.
+Open `http://localhost:3000`. SQLite creates `data/habits.sqlite` automatically.
+Use `npm run dev` to restart on source changes.
 
 ## Project layout
 
@@ -26,4 +29,6 @@ src/
 data/           SQLite database created at runtime
 ```
 
-Each day cell cycles `none → done → not done → none`, including the previous six days. Removing a habit also removes its history through the database foreign key.
+Each day cell cycles `none → done → not done → none`, including the previous six
+days. Removing a habit also removes its history through the database foreign
+key.
